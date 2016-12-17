@@ -2,6 +2,6 @@
 
 ### Table of Contents
 
-* [User manual](https://www.google.com)
+* [User manual](https://github.com/flashxyz/DNA_sequencing_learning/wiki/User-Manual)
 
 
